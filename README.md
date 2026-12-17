@@ -11,6 +11,10 @@
 | Résoudre et tester | La fonction utilise son premier argument pour choisir le message. `git add hello.sh` et `git commit` terminent la fusion. `./hello.sh hello` et `./hello.sh goodbye` vérifient les deux messages. |
 | Publier et relire | `git push -u origin main develop feat-hello feat-goodbye` publie les branches. Après relecture du diff, la pull request de `develop` vers `main` est intégrée par un commit de fusion. |
 
+![Commandes et résultats de hello.sh dans le terminal intégré de VS Code](captures/02-terminal.png)
+
+`git branch -a` affiche les branches locales et distantes. Les commandes `./hello.sh hello` et `./hello.sh goodbye` affichent chacune le message attendu.
+
 ![Pull request Hello et Goodbye fusionnée dans GitHub](captures/01-pull-request.png)
 
 GitHub conserve les deux fonctionnalités et la résolution dans l’historique de la PR. L’exercice a été relu avec le compte auteur.
